@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" fill="none">
+  <rect width="180" height="180" rx="36" fill="#050505"/>
+  <text
+    x="90"
+    y="112"
+    text-anchor="middle"
+    font-family="Arial Black, Helvetica Neue, Arial, sans-serif"
+    font-size="72"
+    font-weight="800"
+    letter-spacing="4"
+    fill="#FFFFFF"
+  >JP</text>
+  <rect x="54" y="132" width="72" height="2" fill="#FFFFFF" opacity="0.55"/>
+</svg>
